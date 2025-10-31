@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Document</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="cab">
+    <h1 class="titulo">Ejercicios DOM</h1>
+    <button id="temaBtn" class="boton">Cambiar tema</button>
+  </div>
+
+  <div class="contenedor">
+
+    <section class="tarjeta hecho-casa" id="tareas">
+      <h2>1. Tareas</h2>
+      <div class="fila">
+        <input id="entradaTarea" class="entrada" placeholder="Nueva tarea...">
+        <button id="btnAgregar" class="boton">Agregar tarea</button>
+      </div>
+      <p id="sinTareas">No hay tareas</p>
+      <ul id="lista" class="lista"></ul>
+    </section>
+
+    <section class="tarjeta hecho-casa" id="galeria">
+      <h2>3. Galería</h2>
+      <img id="grande" class="galeria-grande" src="https://picsum.photos/seed/1/800/600" alt="grande">
+      <div>
+        <img class="mini" src="https://picsum.photos/seed/1/200/150" data-full="https://picsum.photos/seed/1/800/600">
+        <img class="mini" src="https://picsum.photos/seed/2/200/150" data-full="https://picsum.photos/seed/2/800/600">
+        <img class="mini" src="https://picsum.photos/seed/3/200/150" data-full="https://picsum.photos/seed/3/800/600">
+      </div>
+      <div id="modal" class="modal"><button id="btnCerrar" class="cerrar boton">Cerrar</button><img src="" alt="ampliada"></div>
+    </section>
+
+    <section class="tarjeta hecho-casa" id="reloj">
+      <h2>4. Reloj</h2>
+      <div id="relojDiv" class="reloj"></div>
+    </section>
+
+    <section class="tarjeta hecho-casa" id="juego">
+      <h2>5. Juego clic</h2>
+      <div>Tiempo: <span id="tiempo">30</span>s - Puntaje: <span id="puntaje">0</span>
+        <button id="iniciar" class="boton">Iniciar</button>
+      </div>
+      <div id="area" class="zona-juego blanco"></div>
+    </section>
+
+    <section class="tarjeta hecho-casa" id="quiz">
+      <h2>6. Quiz</h2>
+      <div id="pregunta"></div>
+      <div id="opciones"></div>
+      <div class="barra"><i id="progreso"></i></div>
+    </section>
+
+    <section class="tarjeta hecho-casa" id="form">
+      <h2>7. Formulario</h2>
+      <form id="miForm" novalidate>
+        <div><label>Nombre<br><input id="nombre"></label><div id="errNombre" class="err"></div></div>
+        <div><label>Correo<br><input id="correo"></label><div id="errCorreo" class="err"></div></div>
+        <div><label>Contraseña<br><input id="clave" type="password"></label><div id="errClave" class="err"></div></div>
+        <button type="submit" class="boton">Enviar</button>
+      </form>
+    </section>
+
+    <section class="tarjeta hecho-casa" id="calc">
+      <h2>8. Calculadora</h2>
+      <input id="display" class="disp" readonly>
+      <div class="teclas">
+        <button class="num boton">7</button><button class="num boton">8</button><button class="num boton">9</button><button class="op boton">÷</button>
+        <button class="num boton">4</button><button class="num boton">5</button><button class="num boton">6</button><button class="op boton">×</button>
+        <button class="num boton">1</button><button class="num boton">2</button><button class="num boton">3</button><button class="op boton">-</button>
+        <button class="num boton">0</button><button id="limpiar" class="boton">C</button><button id="igual" class="boton">=</button><button class="op boton">+</button>
+      </div>
+    </section>
+
+    <section class="tarjeta hecho-casa" id="magia">
+      <h2>9. Texto mágico</h2>
+      <input id="entradaMagica" class="entrada" placeholder="Escribe...">
+      <div id="salida" class="salida"></div>
+    </section>
+
+    <section class="tarjeta hecho-casa" id="menu">
+      <h2>10. Menú</h2>
+      <div class="menu">
+        <div><button class="menuBtn boton">A</button><div class="sub"><a>Sub A1</a><br><a>Sub A2</a></div></div>
+        <div><button class="menuBtn boton">B</button><div class="sub"><a>Sub B1</a><br><a>Sub B2</a></div></div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

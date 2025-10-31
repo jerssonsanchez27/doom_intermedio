@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  color: #333;
+  margin: 20px;
+}
+.modo-oscuro {
+  background: #222;
+  color: white;
+}
+.boton {
+  padding: 5px 10px;
+  background: lightblue;
+  border: 1px solid #999;
+  cursor: pointer;
+}
+.entrada {
+  padding: 4px;
+}
+.lista {
+  list-style: none;
+  padding: 0;
+}
+.tarea {
+  margin: 5px 0;
+}
+.hecho-casa {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
